@@ -455,6 +455,37 @@
     }
 
 
+    .companion-essay {
+      margin-top: 2rem;
+      padding-top: 1.4rem;
+      position: relative;
+    }
+
+    .companion-essay::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 48px;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    .companion-essay .companion-label {
+      margin: 0 0 0.55rem;
+      color: var(--accent);
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .companion-essay h4 {
+      margin: 0 0 0.8rem;
+      font-size: 1.3rem;
+      font-weight: normal;
+      line-height: 1.35;
+    }
+
     .playlist-block {
       margin-bottom: 3rem;
     }
@@ -854,7 +885,19 @@
 </p>
 
             <p class="related-status">Completed.  Being prepared for literary journal submission.</p>
-            <p>Readers interested in reviewing the unpublished manuscript and offering feedback are welcome to contact me.</p>
+            <p>
+              Readers interested in reviewing the unpublished manuscript and offering feedback are welcome to
+              <a class="text-link" href="#contact">contact me</a>.
+            </p>
+
+            <aside class="companion-essay" aria-labelledby="companion-title">
+              <p class="companion-label">Companion Essay</p>
+              <h4 id="companion-title"><em>On the Possibility of Cognitive Permeability</em></h4>
+              <p>
+                An exploration of whether the boundaries separating individual minds are obstacles to understanding or necessary conditions for it.
+              </p>
+              <p class="related-status">Unpublished.</p>
+            </aside>
           </div>
         </article>
       </section>
